@@ -1,5 +1,5 @@
 import type { Route } from "./+types/home";
-import { Welcome } from "../components/welcome/welcome";
+import { Outlet } from "react-router";
 
 export function meta({ }: Route.MetaArgs) {
   return [
@@ -9,5 +9,9 @@ export function meta({ }: Route.MetaArgs) {
 }
 
 export default function Home() {
-  return <Welcome />;
+  return <div className="p-8">
+    <h1 className="text-center"> Home Page</h1>
+    <Outlet />
+  </div>
+    ;
 }
